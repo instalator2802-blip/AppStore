@@ -36,6 +36,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/VLESS_VPN_1.2_Android6.apk",
       "sha256": "c9278e3c44a63de9202f85ce5cda798c7e5d0dee2c6ed12a716a1cb1a0efcda5",
       "sizeBytes": 43902443
+    },
+    {
+      "name": "Музыка Слава 1.0",
+      "packageName": "ru.muzykaslava.player",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 23,
+      "category": "Музыка",
+      "description": "Оригинальный кассетный плеер «Музыка Слава». Для воспроизведения нужен интернет. Android 6.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Muzyka_Slava_1.0.apk",
+      "sha256": "bd9c0d6fe347baedbcd087299ec878f45046d9c6eae5590e7622f1406c3a90ba",
+      "sizeBytes": 16941
     }
   ],
   "variants": [
