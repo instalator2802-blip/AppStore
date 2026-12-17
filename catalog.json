@@ -48,6 +48,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Muzyka_Slava_1.0.apk",
       "sha256": "bd9c0d6fe347baedbcd087299ec878f45046d9c6eae5590e7622f1406c3a90ba",
       "sizeBytes": 16941
+    },
+    {
+      "name": "Диспетчер приложений 1.2 — Android 6+",
+      "packageName": "ru.slava.appmanager",
+      "versionName": "1.2",
+      "versionCode": 3,
+      "minSdk": 23,
+      "category": "Инструменты",
+      "description": "Управление приложениями, APK/APKS, ADB без root после активации, справочник назначения 295 пакетов. Android 6.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppManager_1.2_Android6.apk",
+      "sha256": "47eb0c537419820723b2a916ab0c59e227e559dda76932000875f9ceaf70c6cb",
+      "sizeBytes": 164341
     }
   ],
   "variants": [
