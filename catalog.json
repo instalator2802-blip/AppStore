@@ -4,14 +4,40 @@
     {
       "name": "Мой магазин",
       "packageName": "ru.slava.appstore",
-      "versionName": "1.0",
-      "versionCode": 1,
+      "versionName": "1.1",
+      "versionCode": 2,
       "minSdk": 23,
       "category": "Инструменты",
-      "description": "Магазин приложений Славы: каталог, скачивание, установка APK и проверка обновлений.",
-      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.0.apk",
-      "sha256": "053cc4ccfb5016ab1ce2be0210b3d28b26962d68446e882b53b6e7937e02d455",
+      "description": "Каталог, скачивание, установка APK и обновления. Поддержка нескольких сборок одного приложения.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.1.apk",
+      "sha256": "2dc56816300ca5ef58cff58014acd64279a4aa4c5deac18536bead4876fb02d2",
       "sizeBytes": 29170
+    },
+    {
+      "name": "Линия 3.0 — Android 6+",
+      "packageName": "me.linija.shell",
+      "versionName": "3.0-android6",
+      "versionCode": 21,
+      "minSdk": 23,
+      "category": "Инструменты",
+      "description": "Версия «Линии» для Android 6.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Linija_3.0_Android6.apk",
+      "sha256": "421f98d0ca29e61855a4bae788c2924a17888b6ea2782300bbc049e70005a251",
+      "sizeBytes": 2377976
+    }
+  ],
+  "variants": [
+    {
+      "name": "Линия 3.0 — Android 8+",
+      "packageName": "me.linija.shell",
+      "versionName": "3.0",
+      "versionCode": 21,
+      "minSdk": 26,
+      "category": "Инструменты",
+      "description": "Оригинальная версия «Линии» для Android 8.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Linija_3.0.apk",
+      "sha256": "e79641ebba7934c5684ad36131cd298ebf25a07caa8a4e51ba58edc27b9de08a",
+      "sizeBytes": 2358410
     }
   ]
 }
