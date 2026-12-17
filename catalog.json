@@ -24,6 +24,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Linija_3.0_Android6.apk",
       "sha256": "421f98d0ca29e61855a4bae788c2924a17888b6ea2782300bbc049e70005a251",
       "sizeBytes": 2377976
+    },
+    {
+      "name": "VLESS VPN 1.2 — Android 6+",
+      "packageName": "ru.slava.vless",
+      "versionName": "1.2",
+      "versionCode": 3,
+      "minSdk": 23,
+      "category": "Инструменты",
+      "description": "VLESS VPN с PIN-защитой и поддержкой REALITY, TLS, Vision. Android 6.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/VLESS_VPN_1.2_Android6.apk",
+      "sha256": "c9278e3c44a63de9202f85ce5cda798c7e5d0dee2c6ed12a716a1cb1a0efcda5",
+      "sizeBytes": 43902443
     }
   ],
   "variants": [
