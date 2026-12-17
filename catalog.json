@@ -1,4 +1,17 @@
 {
   "schemaVersion": 1,
-  "apps": []
+  "apps": [
+    {
+      "name": "Мой магазин",
+      "packageName": "ru.slava.appstore",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 23,
+      "category": "Инструменты",
+      "description": "Магазин приложений Славы: каталог, скачивание, установка APK и проверка обновлений.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.0.apk",
+      "sha256": "053cc4ccfb5016ab1ce2be0210b3d28b26962d68446e882b53b6e7937e02d455",
+      "sizeBytes": 29170
+    }
+  ]
 }
