@@ -84,6 +84,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/VPN_Receiver_1.2_Android6.apk",
       "sha256": "25c6c4e89dede4d59e1e95047e6b0480357707aab4aa4ce3462c2b3f365f4b54",
       "sizeBytes": 37504
+    },
+    {
+      "name": "Центр обмена Лиговский 1.0",
+      "packageName": "ru.ligovsky.board",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 22,
+      "category": "Инструменты",
+      "description": "Табло расчётных курсов покупки и продажи доллара и евро к рублю. Обновление каждые 10 минут, московское время. Нужен интернет.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Ligovsky_1.0.apk",
+      "sha256": "eabdae92ae73efd59e2fa10cfa83ac306df816468ad42c3a88c9813a146e3347",
+      "sizeBytes": 83252
     }
   ],
   "variants": [
