@@ -62,16 +62,16 @@
       "sizeBytes": 164341
     },
     {
-      "name": "VPN Share 1.0 — Android 6+",
+      "name": "VPN Share 1.2 — Android 6+",
       "packageName": "com.slava.vpnshare",
-      "versionName": "1.0",
-      "versionCode": 1,
+      "versionName": "1.2",
+      "versionCode": 3,
       "minSdk": 23,
       "category": "Инструменты",
-      "description": "Раздача интернета через активный VPN телефона или напрямую. HTTP/HTTPS и SOCKS5, без ROOT; Wi-Fi, Wi-Fi Direct, USB, Bluetooth и LAN при поддержке устройством.",
-      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/VPN_Share_1.0_Android6.apk",
-      "sha256": "b253cb9ddcb68429e3e63dad0d1c9f4adc492e829a2cf1899c0a63e85c569e97",
-      "sizeBytes": 33266
+      "description": "Раздача интернета через активный VPN телефона или напрямую. HTTP/HTTPS и SOCKS5, без ROOT; Wi-Fi, Wi-Fi Direct, USB, Bluetooth и LAN при поддержке устройством. Защищённый TLS-доступ к папке Download телефона из Windows Receiver: просмотр и скачивание, только чтение.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/VPN_Share_1.2_Android6.apk",
+      "sha256": "9bccdbb7cbe19bcd7d6f446a3c8feaa704df85ae7f13c289f7ccee27f27cff69",
+      "sizeBytes": 45554
     },
     {
       "name": "VPN Receiver 1.2 — Android 6+",
