@@ -96,6 +96,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Ligovsky_1.1.apk",
       "sha256": "19f3d8b94195045f9a179438ffb198669881ab1ae3b45a88043def1a9dbd9226",
       "sizeBytes": 87348
+    },
+    {
+      "name": "Небо Невы 1.0",
+      "packageName": "ru.neva.nebo",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 26,
+      "category": "Погода",
+      "description": "Погодный альманах Санкт-Петербурга: прогноз погоды, карта осадков и геомагнитная обстановка. Требуется интернет. Android 8.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Nebo_Nevy_1.0.apk",
+      "sha256": "0c05bb8886be0ecd86e0b7ffb83df3096a2b120b0e54e37c0eaff731eaf61824",
+      "sizeBytes": 275566
     }
   ],
   "variants": [
