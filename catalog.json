@@ -86,16 +86,16 @@
       "sizeBytes": 37504
     },
     {
-      "name": "Центр обмена Лиговский 1.0",
+      "name": "Центр обмена Лиговский 1.1",
       "packageName": "ru.ligovsky.board",
-      "versionName": "1.0",
-      "versionCode": 1,
+      "versionName": "1.1",
+      "versionCode": 2,
       "minSdk": 22,
       "category": "Инструменты",
-      "description": "Табло расчётных курсов покупки и продажи доллара и евро к рублю. Обновление каждые 10 минут, московское время. Нужен интернет.",
-      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Ligovsky_1.0.apk",
-      "sha256": "eabdae92ae73efd59e2fa10cfa83ac306df816468ad42c3a88c9813a146e3347",
-      "sizeBytes": 83252
+      "description": "Табло расчётных курсов покупки и продажи доллара и евро к рублю. Автоматическая подгонка под экран и поворот. Обновление каждые 10 минут, московское время. Нужен интернет.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Ligovsky_1.1.apk",
+      "sha256": "19f3d8b94195045f9a179438ffb198669881ab1ae3b45a88043def1a9dbd9226",
+      "sizeBytes": 87348
     }
   ],
   "variants": [
