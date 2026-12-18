@@ -4,14 +4,14 @@
     {
       "name": "Мой магазин",
       "packageName": "ru.slava.appstore",
-      "versionName": "1.1",
-      "versionCode": 2,
+      "versionName": "1.2",
+      "versionCode": 3,
       "minSdk": 23,
       "category": "Инструменты",
-      "description": "Каталог, скачивание, установка APK и обновления. Поддержка нескольких сборок одного приложения.",
-      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.1.apk",
-      "sha256": "2dc56816300ca5ef58cff58014acd64279a4aa4c5deac18536bead4876fb02d2",
-      "sizeBytes": 29170
+      "description": "Каталог Android, установка и обновления APK, отдельный раздел Windows со скачиванием ZIP в Download.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.2.apk",
+      "sha256": "57b5a76b19a20ea9968669b8029a6c26579da744a335a552db7744ae7054ea12",
+      "sizeBytes": 33266
     },
     {
       "name": "Линия 3.0 — Android 6+",
@@ -122,6 +122,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Linija_3.0.apk",
       "sha256": "e79641ebba7934c5684ad36131cd298ebf25a07caa8a4e51ba58edc27b9de08a",
       "sizeBytes": 2358410
+    }
+  ],
+  "windows": [
+    {
+      "name": "VPN Receiver",
+      "versionName": "1.8",
+      "platform": "Windows 10–11 x64",
+      "description": "Приём интернета через VPN Share и скачивание файлов из Download телефона. Распакуйте ZIP на компьютере и запустите Start_VPN_Receiver.exe.",
+      "fileName": "VPN_Receiver_1.8_Windows10-11.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/windows/VPN_Receiver_1.8_Windows10-11.zip",
+      "sha256": "47a7e7aeb347636c4a8d48aee52020f2e7d0048d99b1685aeb87dbbcdcb851ec",
+      "sizeBytes": 34772
     }
   ]
 }
