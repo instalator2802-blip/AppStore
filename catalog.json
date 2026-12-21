@@ -108,6 +108,18 @@
       "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/Nebo_Nevy_1.0.apk",
       "sha256": "0c05bb8886be0ecd86e0b7ffb83df3096a2b120b0e54e37c0eaff731eaf61824",
       "sizeBytes": 275566
+    },
+    {
+      "name": "G.R.O.K. 1.0",
+      "packageName": "app.grok.assistant",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 23,
+      "category": "Инструменты",
+      "description": "Чат G.R.O.K. с кодом входа. Для работы чата нужен интернет. Android 6.0 и новее.",
+      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/GROK_1.0_Android6.apk",
+      "sha256": "2e7f1a06130435d1fb12f34529eb7045f4fea257f2471cbb881d4870cc34600f",
+      "sizeBytes": 20973
     }
   ],
   "variants": [
