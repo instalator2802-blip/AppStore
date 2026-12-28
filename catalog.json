@@ -2,18 +2,6 @@
   "schemaVersion": 1,
   "apps": [
     {
-      "name": "Мой магазин",
-      "packageName": "ru.slava.appstore",
-      "versionName": "1.2",
-      "versionCode": 3,
-      "minSdk": 23,
-      "category": "Инструменты",
-      "description": "Каталог Android, установка и обновления APK, отдельный раздел Windows со скачиванием ZIP в Download.",
-      "apkUrl": "https://raw.githubusercontent.com/instalator2802-blip/AppStore/main/apk/AppStore_1.2.apk",
-      "sha256": "57b5a76b19a20ea9968669b8029a6c26579da744a335a552db7744ae7054ea12",
-      "sizeBytes": 33266
-    },
-    {
       "name": "Линия 3.0 — Android 6+",
       "packageName": "me.linija.shell",
       "versionName": "3.0-android6",
